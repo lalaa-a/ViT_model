@@ -15,8 +15,8 @@ import sys
 # Suppress torch warnings
 torch.set_warn_always(False)
 
-from networks.lm_to_vlm import LM_2_VLM, device
-from datasets.lm_dataloader import LMDataset, get_dataset
+from vlm_train.networks.lm_to_vlm import LM_2_VLM, device
+from vlm_train.datasets.lm_dataloader import LMDataset, get_dataset
 from transformers import AutoTokenizer
 import subprocess
 from rich.console import Console

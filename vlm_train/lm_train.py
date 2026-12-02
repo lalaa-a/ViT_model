@@ -1,10 +1,10 @@
-from datasets.lm_dataloader import get_dataloader
+from vlm_train.datasets.lm_dataloader import get_dataloader
 import torch
 import torch.nn as nn
 import os
 import torch.optim as optim
 from tqdm import tqdm
-from networks.lm_to_vlm import LM_2_VLM
+from vlm_train.networks.lm_to_vlm import LM_2_VLM
 import numpy as np
 from transformers import (
     AutoConfig,

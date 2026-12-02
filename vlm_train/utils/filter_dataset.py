@@ -2,7 +2,7 @@ import os
 import requests
 from PIL import Image
 from io import BytesIO
-from datasets import load_dataset
+from vlm_train.datasets import load_dataset
 
 PARQUET_PATH = "dataset/conceptual-captions-200k.parquet"
 # Configuration

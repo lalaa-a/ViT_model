@@ -1,8 +1,8 @@
 import numpy as np
-from networks.q_former import QFormer
+from vlm_train.networks.q_former import QFormer
 import torch
 from transformers import DistilBertModel
-from datasets.cc_dataloader import get_dataloaders
+from vlm_train.datasets.cc_dataloader import get_dataloaders
 import torch.nn.functional as F
 import torch.optim as optim
 from tqdm import tqdm
